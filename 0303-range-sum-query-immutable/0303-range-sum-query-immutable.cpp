@@ -15,7 +15,7 @@ public:
         if(left == 0){
             return prefix[right];
         }
-        
+
         return prefix[right] - prefix[left-1];
     }
 };
