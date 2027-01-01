@@ -553,4 +553,8 @@
 |  |
 | ------- |
 | [0518-coin-change-ii](https://github.com/Aakash7838/LeetCode-Solutions/tree/master/0518-coin-change-ii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Aakash7838/LeetCode-Solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
